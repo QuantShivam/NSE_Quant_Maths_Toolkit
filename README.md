@@ -49,6 +49,6 @@ This toolkit is the foundation that every later tool in my portfolio — [tradin
 
 ## About the author
 
-**Shivam Tyagi** — CMT Level I charterholder. Python developer focused on quantitative tools for Indian markets. Available for freelance work on data automation, backtesting, and trading analytics projects.
+**Shivam Tyagi** — passed CMT Level I. Python developer focused on quantitative tools for Indian markets. Available for freelance work on data automation, backtesting, and trading analytics projects.
 
 [github.com/QuantShivam](https://github.com/QuantShivam) · [shivam@quantshivam.com](mailto:shivam@quantshivam.com) · [LinkedIn](https://www.linkedin.com/in/-shivam-tyagi-/)
